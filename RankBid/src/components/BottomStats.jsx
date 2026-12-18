@@ -75,7 +75,7 @@ function BottomStats() {
       </div>
 
       <p className="mt-12 text-sm text-[#625a54] sm:text-[15px] dark:text-[#c7bdb6]">
-        Built by <span className="font-medium text-[#ed7656]">Qais Alam</span>
+        Built by <span className="font-medium text-[#ed7656]">Alam</span>
         <span className="mx-1.5 text-stone-400" aria-hidden="true">·</span>
         Made for people building on the web
       </p>
